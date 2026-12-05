@@ -2,7 +2,7 @@
 title: Home
 ---
 
-# Hi, I'm David Yi
+# Aloha, I'm David Yi
 
 Graduate student in Cyber Systems at the Naval Postgraduate School.
 
