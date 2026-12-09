@@ -1,5 +1,5 @@
 ---
-title: Home
+layout: home
 ---
 
 # Aloha, I'm David Yi
