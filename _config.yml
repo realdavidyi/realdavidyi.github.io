@@ -1,3 +1,5 @@
 title: David Yi
 description: Projects, documentation, and artifacts
 theme: minima
+header_pages:
+  - about.md
