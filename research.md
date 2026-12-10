@@ -5,6 +5,7 @@ title: Research
 
 **Thesis (in progress):** *Robust and Concealed Data Poisoning for Image to
 Language Models*
+
 M.S. Engineering Science, Cyber Systems, Naval Postgraduate School, expected
 June 2027
 
