@@ -3,3 +3,5 @@ description: Projects, documentation, and artifacts
 theme: minima
 header_pages:
   - about.md
+  - research.md
+  - reading-list.md

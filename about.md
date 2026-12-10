@@ -3,7 +3,7 @@ layout: page
 title: About
 ---
 
-Aloha! I'm David Yi, a graduate student at Naval Postgraduate School in 
+Aloha! I'm David Yi, a graduate student at Naval Postgraduate School in
 Monterey, California, studying Cyber Systems (MSES, expected June 2027).
 
 ## Interests
