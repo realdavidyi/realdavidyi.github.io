@@ -98,6 +98,20 @@ git fetch --prune          # forget the deleted remote branch
 Working on a branch means `main`, which is the live site, only receives
 changes I have reviewed in a pull request.
 
+### When GitHub has changes my laptop doesn't
+
+Small edits made directly on github.com land on `main` there, so my laptop
+falls behind. `git status` doesn't notice until I check GitHub:
+
+```bash
+git fetch                          # download new commits, change no files
+git status                         # "behind 'origin/main' by 3 commits"
+git log --oneline main..origin/main   # list the commits I don't have yet
+git pull                           # merge them in (a fast-forward)
+```
+
+`fetch` only downloads. `pull` is `fetch` plus a merge.
+
 ### Pull requests on this site
 
 | PR | Change |
@@ -108,6 +122,7 @@ changes I have reviewed in a pull request.
 | #4 | Research and Reading List pages, plus a whitespace cleanup commit |
 | #5 | Custom footer, reading list layout, homepage links |
 | #6 | This Docs page |
+| #7 | Docs: web edits, fetch vs. pull, and the merge conflict |
 
 ## Problems I ran into
 
@@ -128,6 +143,27 @@ changes I have reviewed in a pull request.
 - **Changes not showing up.** Either the Pages build was still running
   (check **Actions**), or the browser was showing a cached page. **Ctrl+F5**
   forces a fresh copy.
+- **Merge conflict (on purpose).** I changed the same line of `index.md` on
+  github.com and on my laptop, committed both, and ran `git fetch`. Git
+  reported the branches had **diverged**: one new commit on each side, so a
+  fast-forward wasn't possible. `git pull --no-rebase` tried to merge and
+  stopped with `CONFLICT (content): Merge conflict in index.md`. Git had
+  written both versions into the file between conflict markers:
+
+  ```
+  <<<<<<< HEAD
+  my laptop's version
+  =======
+  GitHub's version
+  >>>>>>> 62baf2b
+  ```
+
+  I replaced the whole block with one line that combined both edits, checked
+  that no markers were left with `grep`, then ran `git add index.md` (which
+  marks the file as resolved), `git commit` to create the merge commit, and
+  `git push`. `git log --oneline --graph` shows the two lines of history
+  splitting and joining again at the merge commit. If I had wanted to back
+  out, `git merge --abort` returns everything to how it was before the pull.
 - **Truncated PR title.** GitHub cuts PR titles at about 72 characters, so I
   keep commit subject lines short.
 
