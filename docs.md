@@ -119,17 +119,8 @@ git pull                           # merge them in (a fast-forward)
 
 ### Pull requests on this site
 
-| PR | Change |
-|---|---|
-| #1 | Site config and the Minima theme |
-| #2 | Homepage layout and About page |
-| #3 | Fixed a duplicate homepage title and set the menu |
-| #4 | Research and Reading List pages, plus a whitespace cleanup commit |
-| #5 | Custom footer, reading list layout, homepage links |
-| #6 | This Docs page |
-| #7 | Docs: web edits, fetch vs. pull, and the merge conflict |
-| #8 | Research diagrams and Glossary page |
-| #9 | Glossary spacing (custom CSS in `assets/main.scss`) |
+Every change to this site went through a pull request. See the full list on
+[GitHub](https://github.com/realdavidyi/realdavidyi.github.io/pulls?q=is%3Apr+is%3Aclosed).
 
 ## Problems I ran into
 
