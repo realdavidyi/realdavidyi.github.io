@@ -77,5 +77,4 @@ For the published research this work builds on, see the
 ---
 
 *This page describes research in progress. It contains no experimental
-results. Views are my own and do not reflect those of the Naval Postgraduate
-School, the U.S. Navy, or the Department of Defense.*
+results.*
