@@ -26,7 +26,9 @@ realdavidyi.github.io/
 ├── _config.yml           site settings: title, description, theme, menu
 ├── _includes/
 │   └── footer.html       my footer, which overrides Minima's
-├── assets/diagrams/      SVG diagrams on the Research page
+├── assets/
+│   ├── main.scss         custom CSS layered on top of Minima's
+│   └── diagrams/         SVG diagrams on the Research page
 ├── .gitattributes        forces LF line endings for all text files
 ├── index.md              homepage
 ├── about.md              About page
@@ -49,7 +51,8 @@ realdavidyi.github.io/
 - **Theme overrides.** A file in my repo at the same path as a file in the
   theme replaces the theme's version. My `_includes/footer.html` replaces
   Minima's footer, which removed a duplicated name and puts the disclaimer on
-  every page.
+  every page. My `assets/main.scss` loads Minima's styles first, then adds my
+  own CSS on top (the spacing on the Glossary page).
 
 ## My Git workflow
 
@@ -126,6 +129,7 @@ git pull                           # merge them in (a fast-forward)
 | #6 | This Docs page |
 | #7 | Docs: web edits, fetch vs. pull, and the merge conflict |
 | #8 | Research diagrams and Glossary page |
+| #9 | Glossary spacing (custom CSS in `assets/main.scss`) |
 
 ## Problems I ran into
 
