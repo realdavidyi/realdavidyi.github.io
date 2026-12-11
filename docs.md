@@ -26,11 +26,13 @@ realdavidyi.github.io/
 ├── _config.yml           site settings: title, description, theme, menu
 ├── _includes/
 │   └── footer.html       my footer, which overrides Minima's
+├── assets/diagrams/      SVG diagrams on the Research page
 ├── .gitattributes        forces LF line endings for all text files
 ├── index.md              homepage
 ├── about.md              About page
 ├── research.md           thesis overview
 ├── reading-list.md       annotated reading list
+├── glossary.md           definitions of key terms
 ├── docs.md               this page
 └── README.md
 ```
@@ -123,6 +125,7 @@ git pull                           # merge them in (a fast-forward)
 | #5 | Custom footer, reading list layout, homepage links |
 | #6 | This Docs page |
 | #7 | Docs: web edits, fetch vs. pull, and the merge conflict |
+| #8 | Research diagrams and Glossary page |
 
 ## Problems I ran into
 
