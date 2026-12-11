@@ -39,11 +39,23 @@ tested only against attacks not designed to evade them can overstate how well
 they work, a pattern the adversarial machine learning literature has
 documented many times.
 
+![Threat model: an adversary posts poisoned images online; they are scraped into a training corpus, resized, screened by an automated poison detector, and used to train a model that then gives a wrong answer for one concept](/assets/diagrams/threat-model.svg)
+
+*The threat model. No person reviews the scraped images; the automated
+detector is the only inspection they get.*
+
 ## What this thesis asks
 
 My research looks at **feature-collision poisoning** of VLMs, a family of
 attacks in which a poisoned image is optimized so that, inside the model, it
-"looks like" a different concept than it shows. The core questions are:
+"looks like" a different concept than it shows.
+
+![Feature collision: a poison image looks like concept A to a person, but after the model's image encoder it lands among the features of concept B](/assets/diagrams/feature-collision.svg)
+
+*Feature collision. The poison still looks like A, but inside the model it
+sits with B.*
+
+The core questions are:
 
 1. **Detection transfer.** Do poison detectors trained on one
    feature-collision attack also catch a related attack aimed at a different
@@ -72,7 +84,8 @@ That is the number a defender needs to judge whether detection alone is
 enough, or whether training data must be protected by other means.
 
 For the published research this work builds on, see the
-[Reading List](/reading-list.html).
+[Reading List](/reading-list.html). For definitions of the terms used here,
+see the [Glossary](/glossary.html).
 
 ---
 
